@@ -1,0 +1,5 @@
+* loc(): loc() is label-based, so we have to specify rows and columns based on their index/row and column labels.
+* iloc(): iloc() is integer position-based, so we have to specify rows and columns by their integer position values (0-based integer position).
+
+* loc -> label name ('zero', 'one', ...)
+* iloc -> label index (0, 1, ...)

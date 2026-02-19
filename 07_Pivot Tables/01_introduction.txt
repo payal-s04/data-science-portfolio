@@ -1,0 +1,3 @@
+.pivot(): Reshape data based on column values (does not support data aggregation).
+
+.pivot_table(): Create a spreadsheet-style pivot table (supports data aggragation).

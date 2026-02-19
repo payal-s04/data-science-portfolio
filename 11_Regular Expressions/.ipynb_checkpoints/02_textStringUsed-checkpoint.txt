@@ -1,0 +1,6 @@
+Hello World.
+I love Python!!!!!
+My first lucky number is 987-654-321
+My second lucky number is 876-543-210
+My third lucky number is 765-432-100
+My fourth lucky number is 123-456-123-123-456

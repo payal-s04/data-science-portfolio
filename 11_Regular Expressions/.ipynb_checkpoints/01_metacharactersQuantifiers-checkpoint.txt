@@ -1,0 +1,74 @@
+METACHARACTERS
+
+\d → Digit (0–9) : Matches any number.
+\D → Not a digit : Matches anything except numbers.
+\w → Word character : Matches letters, numbers, underscore (a–z, A–Z, 0–9, _)
+\W → Not a word character : Matches symbols, spaces, punctuation.
+\s → Whitespace : Matches space, tab, newline.
+\S → Not whitespace : Matches any visible character.
+. → Any character except newline
+\ → Escape character : Used to match special characters literally. Example: \. matches a dot
+
+
+ANCHORS
+
+^ → Beginning of string. Example: ^Hello → matches "Hello world"
+$ → End of string. Example: world$ → matches "Hello world"
+
+
+QUANTIFIERS
+
+* → 0 or more (greedy) : lo*l matches: ll, lol, loool
++ → 1 or more (greedy) : lo+l matches: lol, loool
+? → 0 or 1 (lazy) : colou?r matches: color, colour
+*? → Lazy match : Matches the shortest possible text.
+{3} → Exactly 3 times
+{n,} → n or more times
+{3,4} → Between 3 and 4 times
+
+
+GROUPING & CHARACTER SETS
+
+( ) → Group : Used to group parts of a pattern. Example: (\+d)-(\+d)-(\+d)
+[ ] → Match any character inside brackets. Example: [abc] matches a OR b OR c; [1-4] matches any number from 1 to 4
+[^ ] → Match any character NOT inside brackets. Example: [^abc] matches anything except a, b, or c
+| → OR operator. Example: cat|dog matches "cat" or "dog"; (9|8)\d{2} matches number 8 or 9, followed by 2 numbers
+
+
+WORD BOUNDARIES
+
+\b → Word boundary : Matches position between word ('-' is not a word character) and space. Example: \bcat matches "cat" but not "scatter"
+\B → Not a word boundary : Matches inside a word. Example: \Bcat matches "scatter" but not "cat"
+
+
+BACKREFERENCE
+
+\1 → Reference to first captured group.
+Example: (\w+)\1
+Matches:
+    hello hello
+    bye bye
+Example: (123-)\1
+Matches:
+    123-123-
+
+
+
+GREEDY vs LAZY
+
+Greedy → matches longest possible text
+Lazy → matches shortest possible text
+
+
+MEMORY TIPS
+
+\d = digit
+\w = word
+\s = space
+. = anything
+^ = start
+$ = end
+
+* = many (0 or more)
++ = one or more
+? = optional (0 or 1)
